@@ -1,0 +1,12 @@
+{
+  "IsEnabled": true,
+  "Name": "CommandHelper",
+  "Version": "1.1.0.0",
+  "Dependencies": [],
+  "Assemblies": [
+    {
+      "Path": "/CommandHelper.dll",
+      "Role": "Client"
+    }
+  ]
+}

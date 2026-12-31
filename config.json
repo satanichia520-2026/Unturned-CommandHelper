@@ -1,0 +1,14 @@
+{
+  "Enabled": true,
+  "ChatBarPosition": "BottomLeft",
+  "MoveChatHistoryWithInput": true,
+  "ChatInputWidth": 520,
+  "QuickSlashOpen": true,
+  "MaxSuggestions": 8,
+  "ShowItemIcons": true,
+  "ShowGhostPreview": true,
+  "WarnWhenCheatsDisabled": true,
+  "PrioritizeRecentCommands": true,
+  "EnableCustomCommands": true,
+  "EnableCommonPluginPresets": false
+}

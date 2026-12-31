@@ -1,0 +1,142 @@
+{
+  "title": {
+    "zh-CN": "自定义插件指令清单",
+    "zh-TW": "自訂插件指令清單",
+    "en": "Custom Plugin Commands"
+  },
+  "description": {
+    "zh-CN": "为 RocketMod / OpenMod 多人服添加自定义指令提示与补全（支持局内保存即热重载）。Args 逗号分隔各参数，可用：item / vehicle / animal / player / location / weather / quest / amount / money / command / 选项1|选项2，多个类型可用 + 组合（如 player+accept|deny）。添加新指令请直接用文本编辑器复制一段 JSON。",
+    "zh-TW": "為 RocketMod / OpenMod 多人服添加自訂指令提示與補全（支援局內儲存即熱重載）。Args 逗號分隔各參數，可用：item / vehicle / animal / player / location / weather / quest / amount / money / command / 選項1|選項2，多個類型可用 + 組合。",
+    "en": "Define custom RocketMod / OpenMod server commands (hot-reloads automatically in-game). Separate positional Args by commas using: item, vehicle, animal, player, location, weather, quest, amount, money, command, or choice1|choice2 (combine with +, e.g. player+accept|deny). Edit this JSON file directly to add new commands."
+  },
+  "sections": [
+    {
+      "id": "tpa",
+      "title": {
+        "zh-CN": "示例指令：/tpa",
+        "zh-TW": "範例指令：/tpa",
+        "en": "Example: /tpa"
+      }
+    },
+    {
+      "id": "buy",
+      "title": {
+        "zh-CN": "示例指令：/buy",
+        "zh-TW": "範例指令：/buy",
+        "en": "Example: /buy"
+      }
+    },
+    {
+      "id": "home",
+      "title": {
+        "zh-CN": "示例指令：/home",
+        "zh-TW": "範例指令：/home",
+        "en": "Example: /home"
+      }
+    }
+  ],
+  "fields": {
+    "tpa.Enabled": {
+      "section": "tpa",
+      "label": { "zh-CN": "启用 /tpa", "zh-TW": "啟用 /tpa", "en": "Enable /tpa" }
+    },
+    "tpa.Description": {
+      "section": "tpa",
+      "label": { "zh-CN": "说明文本", "zh-TW": "說明文字", "en": "Description" }
+    },
+    "tpa.Syntax": {
+      "section": "tpa",
+      "label": { "zh-CN": "语法提示", "zh-TW": "語法提示", "en": "Syntax Hint" }
+    },
+    "tpa.Separator": {
+      "section": "tpa",
+      "label": { "zh-CN": "参数分隔符（空格或 /）", "zh-TW": "參數分隔符（空格或 /）", "en": "Arg Separator (space or /)" }
+    },
+    "tpa.Args": {
+      "section": "tpa",
+      "label": { "zh-CN": "参数补全类型", "zh-TW": "參數補全類型", "en": "Argument Providers" }
+    },
+    "tpa.Aliases": {
+      "section": "tpa",
+      "label": { "zh-CN": "命令别名（逗号分隔）", "zh-TW": "指令別名（逗號分隔）", "en": "Aliases (comma-separated)" }
+    },
+    "tpa.RequiresCheats": {
+      "section": "tpa",
+      "label": { "zh-CN": "需要作弊模式", "zh-TW": "需要作弊模式", "en": "Requires Cheats" }
+    },
+    "tpa.Priority": {
+      "section": "tpa",
+      "label": { "zh-CN": "排序权重 (0~300)", "zh-TW": "排序權重 (0~300)", "en": "Sort Priority (0~300)" },
+      "min": 0,
+      "max": 300
+    },
+    "buy.Enabled": {
+      "section": "buy",
+      "label": { "zh-CN": "启用 /buy", "zh-TW": "啟用 /buy", "en": "Enable /buy" }
+    },
+    "buy.Description": {
+      "section": "buy",
+      "label": { "zh-CN": "说明文本", "zh-TW": "說明文字", "en": "Description" }
+    },
+    "buy.Syntax": {
+      "section": "buy",
+      "label": { "zh-CN": "语法提示", "zh-TW": "語法提示", "en": "Syntax Hint" }
+    },
+    "buy.Separator": {
+      "section": "buy",
+      "label": { "zh-CN": "参数分隔符（空格或 /）", "zh-TW": "參數分隔符（空格或 /）", "en": "Arg Separator (space or /)" }
+    },
+    "buy.Args": {
+      "section": "buy",
+      "label": { "zh-CN": "参数补全类型", "zh-TW": "參數補全類型", "en": "Argument Providers" }
+    },
+    "buy.Aliases": {
+      "section": "buy",
+      "label": { "zh-CN": "命令别名（逗号分隔）", "zh-TW": "指令別名（逗號分隔）", "en": "Aliases (comma-separated)" }
+    },
+    "buy.RequiresCheats": {
+      "section": "buy",
+      "label": { "zh-CN": "需要作弊模式", "zh-TW": "需要作弊模式", "en": "Requires Cheats" }
+    },
+    "buy.Priority": {
+      "section": "buy",
+      "label": { "zh-CN": "排序权重 (0~300)", "zh-TW": "排序權重 (0~300)", "en": "Sort Priority (0~300)" },
+      "min": 0,
+      "max": 300
+    },
+    "home.Enabled": {
+      "section": "home",
+      "label": { "zh-CN": "启用 /home", "zh-TW": "啟用 /home", "en": "Enable /home" }
+    },
+    "home.Description": {
+      "section": "home",
+      "label": { "zh-CN": "说明文本", "zh-TW": "說明文字", "en": "Description" }
+    },
+    "home.Syntax": {
+      "section": "home",
+      "label": { "zh-CN": "语法提示", "zh-TW": "語法提示", "en": "Syntax Hint" }
+    },
+    "home.Separator": {
+      "section": "home",
+      "label": { "zh-CN": "参数分隔符（空格或 /）", "zh-TW": "參數分隔符（空格或 /）", "en": "Arg Separator (space or /)" }
+    },
+    "home.Args": {
+      "section": "home",
+      "label": { "zh-CN": "参数补全类型", "zh-TW": "參數補全類型", "en": "Argument Providers" }
+    },
+    "home.Aliases": {
+      "section": "home",
+      "label": { "zh-CN": "命令别名（逗号分隔）", "zh-TW": "指令別名（逗號分隔）", "en": "Aliases (comma-separated)" }
+    },
+    "home.RequiresCheats": {
+      "section": "home",
+      "label": { "zh-CN": "需要作弊模式", "zh-TW": "需要作弊模式", "en": "Requires Cheats" }
+    },
+    "home.Priority": {
+      "section": "home",
+      "label": { "zh-CN": "排序权重 (0~300)", "zh-TW": "排序權重 (0~300)", "en": "Sort Priority (0~300)" },
+      "min": 0,
+      "max": 300
+    }
+  }
+}

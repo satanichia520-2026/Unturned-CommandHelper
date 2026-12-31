@@ -1,0 +1,227 @@
+{
+  "title": {
+    "zh-CN": "指令助手配置",
+    "zh-TW": "指令助手設定",
+    "en": "CommandHelper Settings"
+  },
+  "description": {
+    "zh-CN": "聊天栏指令实时提示与 Tab 自动补全（支持全部原版与创意工坊物品/载具/动物/地标/天气/任务），并支持左下角聊天栏布局",
+    "zh-TW": "聊天欄指令即時提示與 Tab 自動補全，並支援左下角聊天欄配置",
+    "en": "Real-time command suggestions, Tab autocomplete for vanilla & workshop assets, and configurable bottom-left chat bar layout"
+  },
+  "sections": [
+    {
+      "id": "general",
+      "title": {
+        "zh-CN": "基础开关",
+        "zh-TW": "基礎開關",
+        "en": "General"
+      }
+    },
+    {
+      "id": "layout",
+      "title": {
+        "zh-CN": "聊天输入栏布局",
+        "zh-TW": "聊天輸入欄配置",
+        "en": "Chat Bar Layout"
+      }
+    },
+    {
+      "id": "autocomplete",
+      "title": {
+        "zh-CN": "提示与补全体验",
+        "zh-TW": "提示與補全體驗",
+        "en": "Suggestions & Autocomplete"
+      }
+    },
+    {
+      "id": "plugins",
+      "title": {
+        "zh-CN": "插件与自定义指令",
+        "zh-TW": "插件與自訂指令",
+        "en": "Plugin & Custom Commands"
+      }
+    }
+  ],
+  "fields": {
+    "Enabled": {
+      "section": "general",
+      "label": {
+        "zh-CN": "启用指令助手",
+        "zh-TW": "啟用指令助手",
+        "en": "Enable CommandHelper"
+      },
+      "description": {
+        "zh-CN": "总开关：关闭后完全恢复 Unturned 原版聊天栏与输入行为",
+        "zh-TW": "總開關：關閉後完全恢復 Unturned 原版聊天欄與輸入行為",
+        "en": "Master switch; disable to restore vanilla Unturned chat bar and behavior"
+      }
+    },
+    "QuickSlashOpen": {
+      "section": "general",
+      "label": {
+        "zh-CN": "按 / 键快捷唤出指令栏",
+        "zh-TW": "按 / 鍵快捷喚出指令欄",
+        "en": "Quick Open Chat With / Key"
+      },
+      "description": {
+        "zh-CN": "局内非打字状态直接按 / 键自动打开聊天栏并预填 /",
+        "zh-TW": "局內非打字狀態直接按 / 鍵自動打開聊天欄並預填 /",
+        "en": "Press / while playing to open chat pre-filled with '/'"
+      }
+    },
+    "ChatBarPosition": {
+      "section": "layout",
+      "label": {
+        "zh-CN": "聊天输入栏位置",
+        "zh-TW": "聊天輸入欄位置",
+        "en": "Chat Bar Position"
+      },
+      "description": {
+        "zh-CN": "左下角模式自动贴在血条与状态图标正上方且补全框向上展开；原版模式保持左上并向下展开（左/右键切换）",
+        "zh-TW": "左下角模式自動貼在血條與狀態圖示正上方且補全框向上展開；原版模式保持左上並向下展開",
+        "en": "BottomLeft docks above health/status bars with upward suggestions; Vanilla keeps top-left with downward suggestions"
+      },
+      "widget": "cycle",
+      "options": [
+        {
+          "value": "BottomLeft",
+          "label": {
+            "zh-CN": "左下角 · 状态栏上方 (BottomLeft)",
+            "zh-TW": "左下角 · 狀態欄上方 (BottomLeft)",
+            "en": "Bottom-Left (Above Status Bars)"
+          }
+        },
+        {
+          "value": "Vanilla",
+          "label": {
+            "zh-CN": "原版左上位置 (Vanilla)",
+            "zh-TW": "原版左上位置 (Vanilla)",
+            "en": "Vanilla (Top-Left)"
+          }
+        }
+      ]
+    },
+    "MoveChatHistoryWithInput": {
+      "section": "layout",
+      "label": {
+        "zh-CN": "聊天记录跟随输入栏移动",
+        "zh-TW": "聊天記錄跟隨輸入欄移動",
+        "en": "Move Chat History With Input Bar"
+      },
+      "description": {
+        "zh-CN": "在左下角模式下，将聊天历史消息区一并移至输入栏正上方",
+        "zh-TW": "在左下角模式下，將聊天歷史訊息區一併移至輸入欄正上方",
+        "en": "When using BottomLeft mode, move chat history directly above the bottom-left input bar"
+      }
+    },
+    "ChatInputWidth": {
+      "section": "layout",
+      "label": {
+        "zh-CN": "聊天输入栏宽度 (px)",
+        "zh-TW": "聊天輸入欄寬度 (px)",
+        "en": "Chat Input Width (px)"
+      },
+      "description": {
+        "zh-CN": "输入栏与补全浮层的横向宽度，原版为 500px，推荐 500~680px",
+        "zh-TW": "輸入欄與補全浮層的橫向寬度，原版為 500px，推薦 500~680px",
+        "en": "Horizontal width of the chat input and suggestion dropdown (vanilla 500px)"
+      },
+      "min": 350,
+      "max": 850
+    },
+    "MaxSuggestions": {
+      "section": "autocomplete",
+      "label": {
+        "zh-CN": "最大同时显示候选数",
+        "zh-TW": "最大同時顯示候選數",
+        "en": "Max Visible Suggestions"
+      },
+      "description": {
+        "zh-CN": "下拉列表中同时可见的最多候选项行数（支持 ↑/↓ 与滚轮翻页）",
+        "zh-TW": "下拉列表中同時可見的最多候選項行數（支援 ↑/↓ 與滾輪翻頁）",
+        "en": "Maximum visible rows in the suggestion popup (scroll with Up/Down or mouse wheel)"
+      },
+      "min": 4,
+      "max": 15
+    },
+    "ShowItemIcons": {
+      "section": "autocomplete",
+      "label": {
+        "zh-CN": "物品候选项显示图标",
+        "zh-TW": "物品候選項顯示圖示",
+        "en": "Show Item Icons"
+      },
+      "description": {
+        "zh-CN": "在 /give 补全物品列表左侧渲染原版物品小图标",
+        "zh-TW": "在 /give 補全物品列表左側渲染原版物品小圖示",
+        "en": "Display native Unturned item icons next to /give candidates"
+      }
+    },
+    "ShowGhostPreview": {
+      "section": "autocomplete",
+      "label": {
+        "zh-CN": "输入栏行内补全提示",
+        "zh-TW": "輸入欄行內補全提示",
+        "en": "Show Inline Tab Preview"
+      },
+      "description": {
+        "zh-CN": "在聊天输入栏右侧显示半透明的 Tab 补全目标预览",
+        "zh-TW": "在聊天輸入欄右側顯示半透明的 Tab 補全目標預覽",
+        "en": "Show a subtle inline 'Tab -> ...' hint on the right side of the chat field"
+      }
+    },
+    "WarnWhenCheatsDisabled": {
+      "section": "autocomplete",
+      "label": {
+        "zh-CN": "未开启作弊模式提醒",
+        "zh-TW": "未開啟作弊模式提醒",
+        "en": "Warn When Cheats Disabled"
+      },
+      "description": {
+        "zh-CN": "输入需要作弊权限的指令（如 /give、/vehicle、/teleport）但当前存档未开作弊时，在语法条右侧提示",
+        "zh-TW": "輸入需要作弊權限的指令但當前存檔未開作弊時，在語法條右側提示",
+        "en": "Show a subtle warning when typing cheat commands while cheats are disabled"
+      }
+    },
+    "PrioritizeRecentCommands": {
+      "section": "autocomplete",
+      "label": {
+        "zh-CN": "最近使用指令置顶优先",
+        "zh-TW": "最近使用指令置頂優先",
+        "en": "Prioritize Recent Commands"
+      },
+      "description": {
+        "zh-CN": "自动提升本局最近执行过的指令在候选列表中的排序权重",
+        "zh-TW": "自動提升本局最近執行過的指令在候選列表中的排序權重",
+        "en": "Boost recently executed commands higher in command suggestions"
+      }
+    },
+    "EnableCustomCommands": {
+      "section": "plugins",
+      "label": {
+        "zh-CN": "加载自定义插件指令 (custom_commands.json)",
+        "zh-TW": "載入自訂插件指令 (custom_commands.json)",
+        "en": "Enable Custom Commands (custom_commands.json)"
+      },
+      "description": {
+        "zh-CN": "读取模块目录下的 custom_commands.json 为多人服自定义插件指令提供提示与补全，支持游戏内直接修改并热生效",
+        "zh-TW": "讀取模組目錄下的 custom_commands.json 為多人服自訂插件指令提供提示與補全，支援遊戲內直接修改並熱生效",
+        "en": "Load custom server plugin commands from custom_commands.json (hot-reloads automatically when edited)"
+      }
+    },
+    "EnableCommonPluginPresets": {
+      "section": "plugins",
+      "label": {
+        "zh-CN": "开启常见 RocketMod / OpenMod 插件预设",
+        "zh-TW": "開啟常見 RocketMod / OpenMod 插件預設",
+        "en": "Enable Common RocketMod / OpenMod Presets"
+      },
+      "description": {
+        "zh-CN": "一键内置常见无战眼多人服插件指令（/tpa、/home、/kits、/vault、/buy、/sell、/pay、/i、/v、/tp、/heal 等），单人游玩建议保持关闭",
+        "zh-TW": "一鍵內建常見無戰眼多人服插件指令（/tpa、/home、/kits、/vault、/buy、/sell、/pay、/i、/v、/tp、/heal 等），單人遊玩建議保持關閉",
+        "en": "Enable built-in presets for common RocketMod / OpenMod commands (/tpa, /home, /kits, /vault, /buy, /sell, /pay, /i, /v, /tp, /heal, etc.)"
+      }
+    }
+  }
+}
